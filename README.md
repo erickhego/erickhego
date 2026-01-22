@@ -1,4 +1,17 @@
-## Hi there 👋
+# Hi there 👋
+
+- :computer: **Mechatronics Engineer**
+- 🔭 I’m currently working on COMPAS
+- 🌱 I’m always learning
+- 👯 I’m looking to collaborate on automation systems.
+- 🤔 I’m always asking Why?, How? ...
+- 💬 Ask me about automotive industry
+- 📫 How to reach me: By email <eerick.16@gmail.com>
+- ⚡ Fun fact: I'm a barber
+
+## Contact info
+
+![Website](https://img.shields.io/website?url=https%3A%2F%2Flinkedin.com%2F&style=flat-square&label=LinkedIn&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Ferick-g%C3%B3mez-b59b94138%2F)
 
 <!--
 **erickhego/erickhego** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
