@@ -1,25 +1,31 @@
 name: Update README
 
 on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
+
+schedule:
+
+- cron: '0 */12 * * *' #
+
+workflow_dispatch:
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    name: Update Profile README
 
-    permissions:
-      contents: write
+build:
 
-    steps:
-      - name: Checkout repo
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0   # CRÍTICO
+name: Update this repo's README with recent activity
 
-      - name: Update recent activity
-        uses: Readme-Workflows/recent-activity@main
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+runs-on: ubuntu-latest
+
+permissions:
+
+contents: write
+
+steps:
+
+- uses: actions/checkout@v4
+
+- uses: jamesgeorge007/github-activity-readme@master
+
+env:
+
+GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

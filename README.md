@@ -14,13 +14,9 @@
 ![Website](https://img.shields.io/website?url=https%3A%2F%2Flinkedin.com%2F&style=flat-square&label=LinkedIn&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Ferick-g%C3%B3mez-b59b94138%2F)
 
 ## :zap: Recent activity:
-<!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [erickhego/erickhego](https://github.com/erickhego/erickhego)<br>
-2. ⬆️ Pushed undefined commit(s) to [erickhego/erickhego](https://github.com/erickhego/erickhego)<br>
-3. ⬆️ Pushed undefined commit(s) to [erickhego/erickhego](https://github.com/erickhego/erickhego)<br>
-4. ⬆️ Pushed undefined commit(s) to [erickhego/erickhego](https://github.com/erickhego/erickhego)<br>
-5. ⬆️ Pushed undefined commit(s) to [erickhego/erickhego](https://github.com/erickhego/erickhego)<br>
-<!--RECENT_ACTIVITY:end-->
+<!--START_SECTION:activity-->
+
+<!--END_SECTION:activity-->
 
 
 <!--
