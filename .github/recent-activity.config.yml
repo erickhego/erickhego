@@ -1,0 +1,10 @@
+username: erickhego
+
+max_lines: 5
+
+events:
+  - PushEvent
+  - PullRequestEvent
+  - IssuesEvent
+
+commit_message_template: "⬆️ Pushed {{count}} commit(s) to {{repo}}"
